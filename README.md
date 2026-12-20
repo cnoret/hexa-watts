@@ -5,7 +5,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.67-FF4B4B?logo=streamlit&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-Gradient%20Boosting-F7931E?logo=scikitlearn&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **How weather drives electricity demand** in the twelve regions of mainland France: production mix, renewables, exchanges between regions, and a gradient boosting model that forecasts regional consumption within **5.5 %** on twelve months it never saw (7.3 % for a naive baseline). Delivered as an interactive Streamlit app, in French.
 
@@ -129,4 +129,4 @@ Originally a team project by Simon Berry, Siham Houchi and Christophe Noret, lat
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MITNC-1.0 (MIT + No Claude). See [LICENSE](LICENSE).

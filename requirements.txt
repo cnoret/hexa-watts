@@ -3,7 +3,7 @@
 # changement de version de scikit-learn, le réentraîner avec
 # python scripts/entrainer_modele.py.
 streamlit==1.67.0
-pandas==3.1.1
+pandas==3.1.2
 numpy==2.5.5
 pyarrow==26.0.1
 plotly==7.1.0
